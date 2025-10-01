@@ -1,7 +1,7 @@
 ---
 title: Dr. Fate O'Gara
 email: 
-image: "/images/labbie3.jpg"
+image: "/images/fate.jpeg"
 description: this is meta description
 social:
   - name: paper
